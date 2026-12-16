@@ -1,0 +1,27 @@
+name: lingua_app
+description: A Flutter language learning app with flashcards, lessons, quizzes and progress tracking.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+  flutter_tts: ^4.0.2
+  firebase_core: ^5.3.0
+  cloud_firestore: ^7.3.0
+  firebase_auth: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
