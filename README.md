@@ -6,6 +6,9 @@
 ![Login Screen](l.jpeg)
 ### Home Screen
 ![Home Screen](langua.jpeg)
+### firebase
+![firebase](firebase.png)
+
 ## Run it
 1. `flutter create lingua_app` then replace its `lib/` folder and `pubspec.yaml` with these files
    (or run `flutter create .` inside this folder to generate the platform folders).
