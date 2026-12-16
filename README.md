@@ -1,11 +1,11 @@
 # Lingua – Language Learning App (Flutter)
 
 ## App Screenshots
-### Login Screen
-![Login Screen](screenshots/login.png)
-### Home Screen
-![Home Screen](screenshots/home.png)
 
+### Login Screen
+![Login Screen](l.jpeg)
+### Home Screen
+![Home Screen](langua.jpeg)
 ## Run it
 1. `flutter create lingua_app` then replace its `lib/` folder and `pubspec.yaml` with these files
    (or run `flutter create .` inside this folder to generate the platform folders).
